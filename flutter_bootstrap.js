@@ -48,7 +48,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 // browser never serves an old main.dart.js from its cache (GitHub Pages
 // keeps files 10 min).
 (function () {
-  var v = "212223994" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  var v = "3402365589" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
   if (!v || !_flutter.buildConfig) return;
   (_flutter.buildConfig.builds || []).forEach(function (b) {
     if (b.mainJsPath) b.mainJsPath += '?v=' + encodeURIComponent(v);
@@ -57,7 +57,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "212223994" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "3402365589" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     const appRunner = await engineInitializer.initializeEngine({
