@@ -17,7 +17,7 @@
   <base href="/osuo-web-test/">
 
   <meta charset="UTF-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;wasm-unsafe-eval&#x27; &#x27;sha256-kCusJwjhQuu1JxfBsV9okaONDww1Ud3T4UPr75/Z0jc=&#x27; &#x27;sha256-tprL0m5M/+vVfOig0B6/8MSG1e9lIF/DBecO+MdsBB4=&#x27; &#x27;sha256-8DWugUEgMAZu94MIZ2USqY8HTlMFaKNEFEcFEiA7pts=&#x27; &#x27;sha256-tJVPIRyJvVGtaoOt783nmgNCFkW6i4RzDY/UNWngP0M=&#x27; https://accounts.google.com/gsi/client; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://accounts.google.com/gsi/style; img-src &#x27;self&#x27; data: blob: https://*.googleusercontent.com; font-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27; https://*.r2.cloudflarestorage.com https://world.openfoodfacts.org https://accounts.google.com/gsi/ https://guazgptepaygzjxegypx.supabase.co wss://guazgptepaygzjxegypx.supabase.co https://o4512440391368704.ingest.de.sentry.io; media-src &#x27;self&#x27; blob: https://*.r2.cloudflarestorage.com; worker-src &#x27;self&#x27; blob:; frame-src https://accounts.google.com/gsi/; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#x27;self&#x27;; script-src &#x27;self&#x27; &#x27;wasm-unsafe-eval&#x27; &#x27;sha256-kCusJwjhQuu1JxfBsV9okaONDww1Ud3T4UPr75/Z0jc=&#x27; &#x27;sha256-tprL0m5M/+vVfOig0B6/8MSG1e9lIF/DBecO+MdsBB4=&#x27; &#x27;sha256-8DWugUEgMAZu94MIZ2USqY8HTlMFaKNEFEcFEiA7pts=&#x27; &#x27;sha256-ODx6APBRHr8FrIroHakM13ii7lQ/OmU32XSs078gmrI=&#x27; https://accounts.google.com/gsi/client; style-src &#x27;self&#x27; &#x27;unsafe-inline&#x27; https://accounts.google.com/gsi/style; img-src &#x27;self&#x27; data: blob: https://*.googleusercontent.com; font-src &#x27;self&#x27; data:; connect-src &#x27;self&#x27; https://*.r2.cloudflarestorage.com https://world.openfoodfacts.org https://accounts.google.com/gsi/ https://guazgptepaygzjxegypx.supabase.co wss://guazgptepaygzjxegypx.supabase.co https://o4512440391368704.ingest.de.sentry.io; media-src &#x27;self&#x27; blob: https://*.r2.cloudflarestorage.com; worker-src &#x27;self&#x27; blob:; frame-src https://accounts.google.com/gsi/; object-src &#x27;none&#x27;; base-uri &#x27;self&#x27;; form-action &#x27;self&#x27;">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta content="IE=Edge" http-equiv="X-UA-Compatible">
   <meta name="description" content="Osuo — Build. Track. Evolve.">
@@ -265,7 +265,7 @@ addEventListener("message", eventListener);
 if (!window._flutter) {
   window._flutter = {};
 }
-_flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238b7","wasmHashes":{"canvaskit.wasm":"fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3","chromium/canvaskit.wasm":"ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf","skwasm.wasm":"e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1","skwasm_heavy.wasm":"565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635","webparagraph/canvaskit.wasm":"0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254","wimp.wasm":"e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}],"useLocalCanvasKit":true};
+_flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238b7","wasmHashes":{"canvaskit.wasm":"fbed517a43e82452404446683f00f2e876d835aed84410695759e67b6bb01cd3","chromium/canvaskit.wasm":"ae8ff1d858140f7b1300ced3fa89fb8c9dce0a400a0f4f1e11f6dcfb3315fdcf","skwasm.wasm":"e540fd5e8303b7b68ec2718cb49e9c421f8ade3075b15e02a7059a62654df9a1","skwasm_heavy.wasm":"565f5cc1cca6ab120f11934b105f01fec4b58b480c82e0889dca93af8e6f8635","webparagraph/canvaskit.wasm":"0ce1b05082efdc8529550e8a01f6ff0593972d55525035010e26f5600aa9f254","wimp.wasm":"e924eaafd801d41e017d178f3fd5cf8a417f641fe35c9ed34a4e1d7582283e0c","sqlite3.wasm":"13d3f11d05b39ba0618a7115fb41640a5d48b6300f5d3f325f554b42bd6688a4","zxing/zxing_reader.wasm":"5003fb4b88c4fbd1fd518a2fd8c8ad365c519e183a08c03a322dddfea3cea84e"},"builds":[{"compileTarget":"dart2js","renderer":"canvaskit","mainJsPath":"main.dart.js"},{}],"useLocalCanvasKit":true};
 
 
 // Osuo web test version: Flutter on the web never reads the iPhone safe
@@ -275,7 +275,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 // browser never serves an old main.dart.js from its cache (GitHub Pages
 // keeps files 10 min).
 (function () {
-  var v = "1921905885" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
+  var v = "3574061307" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */;
   if (!v || !_flutter.buildConfig) return;
   (_flutter.buildConfig.builds || []).forEach(function (b) {
     if (b.mainJsPath) b.mainJsPath += '?v=' + encodeURIComponent(v);
@@ -284,7 +284,7 @@ _flutter.buildConfig = {"engineRevision":"89c39edfdfae2949f6806e4a315c0c08522238
 
 _flutter.loader.load({
   serviceWorkerSettings: {
-    serviceWorkerVersion: "1921905885" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "3574061307" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function (engineInitializer) {
     const appRunner = await engineInitializer.initializeEngine({
